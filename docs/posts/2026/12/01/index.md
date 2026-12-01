@@ -41,9 +41,10 @@ Today is December 1st, marking the beginning of Advent—which for us, of course
 | [Advent of Hack (Casco)](https://www.adventofhack.com/) | Finding security bugs in small apps |
 | [Advent of Networking (PingMyNetwork)](https://pingmynetwork.com/event/advent-of-networking-2026) | Networking challenges |
 
-!!! note
-    Credit to an ongoing tracker: [github.com/RazviOverflow/advent-of-hacks](https://github.com/RazviOverflow/advent-of-hacks)
+See also this ongoing tracker: [github.com/RazviOverflow/advent-of-hacks](https://github.com/RazviOverflow/advent-of-hacks)
 
+!!! note "Weekly Dev Chat IRL"
+    Join us on December 17th for an in-person meeting where we will participate in Advents of Code/Cyber.  More details to follow...
 
 Everyone is welcome to [join](https://weeklydevchat.com/join/) as long as you are kind, supportive, and respectful of others. Proton Meet link will be posted at 12pm ABT (CST).
 

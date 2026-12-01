@@ -74,12 +74,23 @@ sponsors:
       - label: Dev Edmonton
         url: https://devedmonton.com/
 
+  aaron-y:
+    name: Aaron Y.
+    image: aaron-y.webp
+    tier: Individual Donor
+    links:
+      - label: GitHub
+        url: https://github.com/ajyong
+      - label: LinkedIn
+        url: https://www.linkedin.com/in/ajyong/
+
 years:
   2026:
     - saturday-mp
     - dev-edmonton
     - edmonton-unlimited
     - austin-doan
+    - aaron-y
 
   2025:
     - saturday-mp

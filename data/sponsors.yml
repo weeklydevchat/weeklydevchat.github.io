@@ -84,12 +84,22 @@ sponsors:
       - label: LinkedIn
         url: https://www.linkedin.com/in/ajyong/
 
+  andrew-steadman:
+    name: Andrew Steadman
+    image: andrew-steadman.webp
+    tier: Individual Donor
+    description: Hacker / Developer
+    links:
+      - label: Website
+        url: https://andrewsteadman.com/
+
 years:
   2026:
     - saturday-mp
     - dev-edmonton
     - edmonton-unlimited
     - austin-doan
+    - andrew-steadman
     - aaron-y
 
   2025:
@@ -97,3 +107,4 @@ years:
     - dev-edmonton
     - edmonton-unlimited
     - austin-doan
+    - andrew-steadman

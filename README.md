@@ -179,7 +179,7 @@ This script requires `pyyaml`, which is included in the dev dependencies. It is 
 
 ## Updating Sponsors
 
-Sponsor and donor entries live in [`data/sponsors.yml`](data/sponsors.yml), which is loaded into the sponsors page via the [`mkdocs-macros`](https://mkdocs-macros-plugin.readthedocs.io/) plugin. The file's header comment documents the schema, consent policy, and how to reference one sponsor across multiple years. Place sponsor logos in `docs/assets/sponsors/` and reference the filename via the `image:` field (e.g. `image: example.png` → `docs/assets/sponsors/example.png`). Optimize logos with `python3 scripts/optimize_image.py` before committing.
+Sponsor and donor entries live in [`data/sponsors.yml`](data/sponsors.yml), which is loaded into the sponsors page via the [`mkdocs-macros`](https://mkdocs-macros-plugin.readthedocs.io/) plugin. The file's header comment documents the schema, consent policy, and how to reference one sponsor across multiple years. Sponsor IDs (`sponsor-NNNNN`) are assigned by the maintainer from a private sponsor list, so ask for one rather than picking your own. Name each logo after its sponsor's ID, place it in `docs/assets/sponsors/`, and reference the filename via the `image:` field (e.g. `image: sponsor-00001.webp` → `docs/assets/sponsors/sponsor-00001.webp`). Optimize logos with `python3 scripts/optimize_image.py` before committing.
 
 ## Project Structure
 

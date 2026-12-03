@@ -4,6 +4,8 @@
 # in each year under `years:`. This avoids duplicating a sponsor's record
 # when they return across multiple years — update their info in one place.
 #
+# IDs (sponsor-NNNNN) come from a private sponsor list.
+#
 # Sponsor fields:
 #   name         (required) Display name.
 #   image        (optional) Filename in docs/assets/sponsors/.
@@ -19,9 +21,9 @@
 # Example (commented out — copy, uncomment, and edit when adding a sponsor):
 #
 # sponsors:
-#   example-org:
+#   sponsor-00000:
 #     name: Example Org
-#     image: example.png
+#     image: sponsor-00000.webp
 #     tier: Community Partner
 #     description: Thanks to Example Org for supporting the community.
 #     links:
@@ -29,9 +31,9 @@
 #         url: https://example.com/
 
 sponsors:
-  saturday-mp:
+  sponsor-00001:
     name: Saturday Morning Productions
-    image: saturday-morning-productions.webp
+    image: sponsor-00001.webp
     tier: Primary Sponsor
     description: Main financial sponsor that pays the bills and keeps the lights on.  Check out their open source projects, the SaturdayMP Show, and give them a shout if you are struggling to get software out the door.
     links:
@@ -42,21 +44,20 @@ sponsors:
       - label: SaturdayMP Show
         url: https://www.youtube.com/@saturdaymp
 
-  dev-edmonton:
+  sponsor-00002:
     name: Dev Edmonton Society
-    image: dev-edmonton.webp
+    image: sponsor-00002.webp
     tier: Community Partner
-    description: Provides a Slack Workspace, assitance booking rooms for IRL events, and other support not only for the Weekly Dev Chat but for other YEG groups and events.  You should consider becoming a member and joining their Slack.
+    description: Provides a Slack Workspace, assistance booking rooms for IRL events, and other support not only for the Weekly Dev Chat but for other YEG groups and events.  You should consider becoming a member and joining their Slack.
     links:
       - label: Website
         url: https://devedmonton.com/
 
-  edmonton-unlimited:
+  sponsor-00003:
     name: Edmonton Unlimited
-    image: edmonton-unlimited.webp
+    image: sponsor-00003.webp
     tier: Community Partner
-    description: Is kind enough to post Weekly Dev Chat events on their popular Meetup Organization.  They are also a great resource for startups and people looking to connect with other technologists with their many programs, workshops, and open desks.
-
+    description: Is kind enough to post Weekly Dev Chat events on their popular Meetup Organization.  They are also a great resource for startups and people looking to connect with other technologists with their many programs, workshops, and open hot desks.
     links:
       - label: Website
         url: https://edmontonunlimited.com/
@@ -64,19 +65,38 @@ sponsors:
         url: https://www.meetup.com/edmontonunlimited/
       - label: Luma
         url: https://luma.com/user/edmontonunltd
-  
-  austin-doan:
+
+  sponsor-00004:
     name: Austin Doan
-    tier: Individual Donor 
+    tier: Individual Donor
     links:
       - label: LinkedIn
         url: https://www.linkedin.com/in/austinpwd/
       - label: Dev Edmonton
         url: https://devedmonton.com/
 
-  aaron-y:
+  sponsor-00005:
+    name: Andrew Steadman
+    image: sponsor-00005.webp
+    tier: Individual Donor
+    description: Hacker / Developer
+    links:
+      - label: Website
+        url: https://andrewsteadman.com/
+
+  sponsor-00006:
+    name: Anonymous
+    tier: Individual Donor
+    description: Thank you to our anonymous donor for supporting the community.
+
+  sponsor-00007:
+    name: Anonymous
+    tier: Individual Donor
+    description: Thank you to our anonymous donor for supporting the community.
+
+  sponsor-00008:
     name: Aaron Y.
-    image: aaron-y.webp
+    image: sponsor-00008.webp
     tier: Individual Donor
     links:
       - label: GitHub
@@ -84,27 +104,20 @@ sponsors:
       - label: LinkedIn
         url: https://www.linkedin.com/in/ajyong/
 
-  andrew-steadman:
-    name: Andrew Steadman
-    image: andrew-steadman.webp
-    tier: Individual Donor
-    description: Hacker / Developer
-    links:
-      - label: Website
-        url: https://andrewsteadman.com/
-
 years:
   2026:
-    - saturday-mp
-    - dev-edmonton
-    - edmonton-unlimited
-    - austin-doan
-    - andrew-steadman
-    - aaron-y
+    - sponsor-00001
+    - sponsor-00002
+    - sponsor-00003
+    - sponsor-00004
+    - sponsor-00005
+    - sponsor-00006
+    - sponsor-00007
+    - sponsor-00008
 
   2025:
-    - saturday-mp
-    - dev-edmonton
-    - edmonton-unlimited
-    - austin-doan
-    - andrew-steadman
+    - sponsor-00001
+    - sponsor-00002
+    - sponsor-00003
+    - sponsor-00004
+    - sponsor-00005

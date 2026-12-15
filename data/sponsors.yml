@@ -104,6 +104,11 @@ sponsors:
       - label: LinkedIn
         url: https://www.linkedin.com/in/ajyong/
 
+  sponsor-00009:
+    name: Anonymous
+    tier: Individual Donor
+    description: Thank you to our anonymous donor for supporting the community.
+
 years:
   2026:
     - sponsor-00001
@@ -114,6 +119,7 @@ years:
     - sponsor-00006
     - sponsor-00007
     - sponsor-00008
+    - sponsor-00009
 
   2025:
     - sponsor-00001

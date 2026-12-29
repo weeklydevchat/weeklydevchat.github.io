@@ -11,7 +11,7 @@ tags:
   - ai
 ---
 
-This is our last meeting of the year. What are the big stories? What are the underreported stories? New languages? New tools? New trends? Come share your highlights, insights, and delights.
+This is our final meeting of the year. What are the big stories? What are the underreported stories? New languages? New tools? New trends? Come share your highlights, insights, and delights.
 
 Or you can just tell us what Santa Claus kindly gave you.
 

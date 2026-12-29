@@ -11,7 +11,7 @@ tags:
   - edmonton
   - advent-of-code
   - advent-of-cyber
-pin: true
+pin: false
 ---
 
 It’s the holiday season and that means Advent of Code/Cyber! These are daily coding or cyber security challenges that get harder as the month goes on.

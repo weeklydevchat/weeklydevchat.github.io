@@ -10,7 +10,7 @@ tags:
   - weeklydevchat
   - virtual-host
   - volunteer-opportunity
-pin: true
+pin: false
 ---
 
 The Weekly Dev Chat is looking for another host for our virtual chats. This is a volunteer role (i.e. no pay) to support your fellow developers and make your heart grow three sizes. Not enough? Best I can offer right now is to put hosting WDC on your resume and a reference.

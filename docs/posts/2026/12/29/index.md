@@ -1,6 +1,6 @@
 ---
 title: "Year in Review"
-date: 2025-12-29
+date: 2026-12-29
 authors:
  - norm
 categories:

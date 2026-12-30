@@ -5,8 +5,8 @@ authors:
     avatar: /hosts/chris.webp
   norm:
     name: Norman Lorrain
-    description: Host
-    avatar: /hosts/norm.webp
+    description: Past Host
+    avatar: /past-hosts/norm.webp
   omar:
     name: Omar Ashour
     description: Host

@@ -45,3 +45,15 @@ I enjoy writing software and talking and thinking about how to write software be
 I got into programming because I wanted to build an app for this startup idea I had. Turned out the app idea was terrible, but learning to code wasn't. I'm still hacking around on projects and attempting to build Startups, but I also work as a full-stack developer at Punchcard Systems.
 
 [LinkedIn](https://linkedin.com/in/birm/)
+
+
+
+## Norm Lorrain
+
+![](norm.webp){: style="width:150px;float: left;padding-right: 10px;"}
+
+
+I have degrees in EE and CS and have worked in industries from broadcast communications to nuclear power to SCADA. Currently call myself semi-retired, working part-time as an IT manager at a local healthcare clinic. Our first computer was a Heathkit HS-151, in 1984, programmed in GW-Basic and Turbo Pascal. My first IT summer job was writing Cobol code on an HP mainframe terminal. I love to work with embedded systems and have worked mostly in C and C++. These days I usually program in Python. I'm curious about many things; YouTube's algorithm has a hard time with me 😏.
+
+[LinkedIn](https://www.linkedin.com/in/normanlorrain/)
+
